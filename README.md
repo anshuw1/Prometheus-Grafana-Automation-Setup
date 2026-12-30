@@ -48,3 +48,7 @@ Contributions are welcome! Please open an issue or submit a pull request for any
 ---
 
 Feel free to reach out if you have any questions or need further assistance.
+
+## Licence
+
+MIT — see [LICENSE](LICENSE).
